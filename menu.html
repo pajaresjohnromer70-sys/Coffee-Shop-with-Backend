@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brew Haven - Menu</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Brew Haven</div>
+            <div class="nav-links">
+                <ul id="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="login.html">Login</a></li>
+                    <li><a href="register.html">Register</a></li>
+                </ul>
+                <div class="search-bar">
+                    <input type="text" placeholder="Search menu...">
+                    <button>🔍</button>
+                </div>
+                <a href="cart.html" class="cart-icon">🛒 <span id="cart-count">0</span></a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="menu-hero">
+            <h1>Our Menu</h1>
+            <p>Discover our range of premium coffees, teas, and treats.</p>
+        </section>
+        <section class="menu-grid">
+            <div class="menu-card" data-id="1" data-name="Espresso" data-price="3.50">
+                <img src="espresso.jpg" alt="Espresso">
+                <h3>Espresso</h3>
+                <p>$3.50 - Rich and bold.</p>
+                <button class="btn small add-to-cart">Add to Cart</button>
+            </div>
+            <div class="menu-card" data-id="2" data-name="Latte" data-price="4.00">
+                <img src="latte.jpg" alt="Latte">
+                <h3>Latte</h3>
+                <p>$4.00 - Creamy and smooth.</p>
+                <button class="btn small add-to-cart">Add to Cart</button>
+            </div>
+            <div class="menu-card" data-id="4" data-name="Cappuccino" data-price="4.25">
+                <img src="cappuccino.jpg" alt="Cappuccino">
+                <h3>Cappuccino</h3>
+                <p>$4.25 - Frothy perfection.</p>
+                <button class="btn small add-to-cart">Add to Cart</button>
+            </div>
+            <div class="menu-card" data-id="5" data-name="Macchiatto" data-price="2.50">
+                <img src="iced.jpg" alt="Iced Caramel Macchiatto">
+                <h3>Caramel Macchiatto</h3>
+                <p>$2.50 - Flaky and buttery.</p>
+                <button class="btn small add-to-cart">Add to Cart</button>
+            </div>
+            <div class="menu-card" data-id="6" data-name="Macchiatto" data-price="3.00">
+                <img src="Macciatto.jpg" alt="Macchiatto">
+                <h3>Macchiatto</h3>
+                <p>$3.00 - Soothing blend.</p>
+                <button class="btn small add-to-cart">Add to Cart</button>
+            </div>
+            <div class="menu-card" data-id="7" data-name="Americano" data-price="3.25">
+                <img src="americano.jpg" alt="Americano">
+                <h3>Americano</h3>
+                <p>$3.25 - Freshly baked.</p>
+                <button class="btn small add-to-cart">Add to Cart</button>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#">📘 Facebook</a>
+                    <a href="#">📷 Instagram</a>
+                    <a href="#">🐦 Twitter</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Newsletter</h4>
+                <input type="email" placeholder="Your email">
+                <button class="btn small">Subscribe</button>
+            </div>
+        </div>
+        <p>&copy; 2023 Brew Haven. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

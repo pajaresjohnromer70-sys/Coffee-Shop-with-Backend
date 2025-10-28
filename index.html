@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brew Haven - Premium Coffee & Tea</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Brew Haven</div>
+            <div class="nav-links">
+                <ul id="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="login.html">Login</a></li>
+                    <li><a href="register.html">Register</a></li>
+                </ul>
+                <div class="search-bar">
+                    <input type="text" placeholder="Search...">
+                    <button>🔍</button>
+                </div>
+                <a href="cart.html" class="cart-icon">🛒 <span id="cart-count">0</span></a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Experience the Finest Brews</h1>
+                <p>Indulge in our handcrafted coffees, teas, and pastries made with the freshest ingredients.</p>
+                <a href="menu.html" class="btn primary">Explore Menu</a>
+                <a href="#store-locator" class="btn secondary">Find a Store</a>
+            </div>
+        </section>
+        <section class="featured-menu">
+            <h2>Featured Drinks</h2>
+            <div class="menu-grid">
+                <div class="menu-card" data-id="1" data-name="Classic Espresso" data-price="3.50">
+                    <img src="espresso.jpg" alt="Espresso">
+                    <h3>Classic Espresso</h3>
+                    <p>$3.50 - Bold and intense.</p>
+                    <button class="btn small add-to-cart">Add to Cart</button>
+                </div>
+                <div class="menu-card" data-id="2" data-name="Vanilla Latte" data-price="4.50">
+                    <img src="latte.jpg" alt="Latte">
+                    <h3>Vanilla Latte</h3>
+                    <p>$4.50 - Creamy and sweet.</p>
+                    <button class="btn small add-to-cart">Add to Cart</button>
+                </div>
+                <div class="menu-card" data-id="3" data-name="Green Tea" data-price="3.00">
+                    <img src="cappuccino.jpg" alt="Tea">
+                    <h3>Green Tea</h3>
+                    <p>$3.00 - Refreshing and healthy.</p>
+                    <button class="btn small add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+        <section class="story">
+            <div class="story-content">
+                <h2>Our Story</h2>
+                <p>At Brew Haven, we're passionate about bringing you the world's best coffee and tea. From bean to cup, every sip is crafted with care.</p>
+                <a href="about.html" class="btn primary">Learn More</a>
+            </div>
+            <img src="americano.jpg" alt="Coffee Beans">
+        </section>
+        <section id="store-locator" class="store-locator">
+            <h2>Find Us Near You</h2>
+            <p>Over 100 locations worldwide. Enter your location to find the closest Brew Haven.</p>
+            <input type="text" placeholder="Enter city or zip code">
+            <button class="btn primary">Search</button>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#">📘 Facebook</a>
+                    <a href="#">📷 Instagram</a>
+                    <a href="#">🐦 Twitter</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Newsletter</h4>
+                <input type="email" placeholder="Your email">
+                <button class="btn small">Subscribe</button>
+            </div>
+        </div>
+        <p>&copy; 2023 Brew Haven. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
